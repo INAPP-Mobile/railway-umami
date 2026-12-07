@@ -5,7 +5,7 @@
 # License:          MIT
 # =============================================================================
 
-FROM ghcr.io/umami-software/umami:3.5.0
+FROM ghcr.io/umami-software/umami:3.5.1
 
 ARG BUILD_YEAR=2026
 
