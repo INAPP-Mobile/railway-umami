@@ -1,6 +1,6 @@
 {
   "DATABASE_URL": {
-    "defaultValue": "postgresql://postgres:postgres@postgres.railway.internal:5432/umami",
+    "defaultValue": "postgresql://postgres:${{postgres.POSTGRES_PASSWORD}}@postgres.railway.internal:5432/umami",
     "description": "PostgreSQL connection string. Points at the sibling 'postgres' Railway service in this template.",
     "isOptional": false
   },
