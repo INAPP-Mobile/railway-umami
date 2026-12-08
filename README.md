@@ -4,6 +4,10 @@
 
 Umami is a simple, fast, privacy-focused alternative to Google Analytics. One-click deploy on Railway with a PostgreSQL companion database.
 
+![Umami screenshot](assets/screenshot.png)
+
+*Screenshot from the upstream Umami project.*
+
 ## About Hosting
 
 Umami provides a powerful analytics platform with:
